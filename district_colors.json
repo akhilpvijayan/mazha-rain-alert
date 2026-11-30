@@ -1,8 +1,10 @@
 {
-  "scraped_at": "2026-11-30T10:05:45.795761+05:30",
+  "scraped_at": "2026-11-30T21:47:14.399509+05:30",
   "date": "2026-11-30",
   "has_data_for_today": false,
-  "available_dates": [],
+  "available_dates": [
+    "2026-12-04"
+  ],
   "colors": {
     "Alappuzha": "green",
     "Ernakulam": "green",
