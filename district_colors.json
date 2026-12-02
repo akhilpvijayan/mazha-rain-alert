@@ -1,9 +1,10 @@
 {
-  "scraped_at": "2026-12-01T12:51:09.799165+05:30",
-  "date": "2026-12-01",
+  "scraped_at": "2026-12-02T10:32:30.873650+05:30",
+  "date": "2026-12-02",
   "has_data_for_today": false,
   "available_dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "colors": {
     "Alappuzha": "green",

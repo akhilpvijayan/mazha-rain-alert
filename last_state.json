@@ -13,6 +13,17 @@
           "Thiruvananthapuram",
           "Kollam"
         ]
+      },
+      {
+        "date": "2026-12-05",
+        "districts_ml": [
+          "തിരുവനന്തപുരം",
+          "കൊല്ലം"
+        ],
+        "districts_en": [
+          "Thiruvananthapuram",
+          "Kollam"
+        ]
       }
     ]
   },
@@ -41,7 +52,8 @@
     "Wayanad": "green"
   },
   "available_dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
-  "scraped_at": "2026-12-01T12:51:09.799165+05:30"
+  "scraped_at": "2026-12-02T10:32:30.873650+05:30"
 }
