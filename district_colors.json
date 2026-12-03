@@ -1,15 +1,16 @@
 {
-  "scraped_at": "2026-12-02T10:32:30.873650+05:30",
-  "date": "2026-12-02",
-  "has_data_for_today": false,
+  "scraped_at": "2026-12-03T11:11:34.396163+05:30",
+  "date": "2026-12-03",
+  "has_data_for_today": true,
   "available_dates": [
-    "2026-12-04",
-    "2026-12-05"
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
   ],
   "colors": {
     "Alappuzha": "green",
     "Ernakulam": "green",
-    "Idukki": "green",
+    "Idukki": "yellow",
     "Kannur": "green",
     "Kasaragod": "green",
     "Kollam": "green",
