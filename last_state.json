@@ -2,62 +2,13 @@
   "alerts": {
     "red": [],
     "orange": [],
-    "yellow": [
-      {
-        "date": "2026-12-02",
-        "districts_ml": [
-          "തിരുവനന്തപുരം",
-          "കൊല്ലം",
-          "പത്തനംതിട്ട",
-          "ഇടുക്കി"
-        ],
-        "districts_en": [
-          "Thiruvananthapuram",
-          "Kollam",
-          "Pathanamthitta",
-          "Idukki"
-        ]
-      },
-      {
-        "date": "2026-12-03",
-        "districts_ml": [
-          "ഇടുക്കി"
-        ],
-        "districts_en": [
-          "Idukki"
-        ]
-      },
-      {
-        "date": "2026-12-04",
-        "districts_ml": [
-          "തിരുവനന്തപുരം",
-          "കൊല്ലം"
-        ],
-        "districts_en": [
-          "Thiruvananthapuram",
-          "Kollam"
-        ]
-      }
-    ]
+    "yellow": []
   },
-  "district_alert_map": {
-    "Thiruvananthapuram": [
-      "yellow"
-    ],
-    "Kollam": [
-      "yellow"
-    ],
-    "Pathanamthitta": [
-      "yellow"
-    ],
-    "Idukki": [
-      "yellow"
-    ]
-  },
+  "district_alert_map": {},
   "district_colors": {
     "Alappuzha": "green",
     "Ernakulam": "green",
-    "Idukki": "yellow",
+    "Idukki": "green",
     "Kannur": "green",
     "Kasaragod": "green",
     "Kollam": "green",
@@ -70,10 +21,6 @@
     "Thrissur": "green",
     "Wayanad": "green"
   },
-  "available_dates": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04"
-  ],
-  "scraped_at": "2026-12-03T11:11:34.396163+05:30"
+  "available_dates": [],
+  "scraped_at": "2026-12-04T11:54:49.132664+05:30"
 }
